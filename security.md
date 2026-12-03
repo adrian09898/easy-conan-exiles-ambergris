@@ -192,6 +192,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Conan Exiles · Updated 2026-12-02 · Shared under the MIT License*
+*Conan Exiles · Updated 2026-12-03 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-02 -->
+<!-- last reviewed 2026-12-03 -->
